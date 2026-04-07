@@ -1,0 +1,21 @@
+export const galleryItems = [
+  { id:1, category:'Coloração', title:'Balayage Natural', description:'De liso escuro a um balayage mel luminoso.',
+    before:{ gradient:'linear-gradient(145deg,#2c1f2e,#4a3a4d)', label:'Antes' },
+    after:{  gradient:'linear-gradient(145deg,#c4956a,#e8c99a,#f5e4c3)', label:'Depois' } },
+  { id:2, category:'Corte', title:'Bob Moderno', description:'Transformação total com corte bob texturizado.',
+    before:{ gradient:'linear-gradient(145deg,#1a1226,#3d2d4a)', label:'Antes' },
+    after:{  gradient:'linear-gradient(145deg,#7a5ba0,#a987c8,#d4bee8)', label:'Depois' } },
+  { id:3, category:'Tratamento', title:'Hidratação Profunda', description:'Cachos definidos com nutrição intensiva.',
+    before:{ gradient:'linear-gradient(145deg,#2d2118,#5c4033)', label:'Antes' },
+    after:{  gradient:'linear-gradient(145deg,#8b6343,#c49a6c,#e8c99a)', label:'Depois' } },
+  { id:4, category:'Coloração', title:'Vivid — Roxo', description:'Do castanho escuro a um roxo vibrante e ousado.',
+    before:{ gradient:'linear-gradient(145deg,#1a1226,#2d1f3a)', label:'Antes' },
+    after:{  gradient:'linear-gradient(145deg,#4a1a6e,#8b3fc8,#c084e8)', label:'Depois' } },
+  { id:5, category:'Maquilhagem', title:'Make Nuance', description:'Maquilhagem editorial para evento especial.',
+    before:{ gradient:'linear-gradient(145deg,#c9a882,#e0c8a8)', label:'Antes' },
+    after:{  gradient:'linear-gradient(145deg,#8b5e3c,#c4845a,#e8b898)', label:'Depois' } },
+  { id:6, category:'Corte', title:'Camadas & Volume', description:'Corte em camadas que devolveu vida e leveza.',
+    before:{ gradient:'linear-gradient(145deg,#2a1f28,#4d3a50)', label:'Antes' },
+    after:{  gradient:'linear-gradient(145deg,#a987c8,#c8aadf,#f2ebf8)', label:'Depois' } },
+]
+export const galleryCategories = ['Todos', ...new Set(galleryItems.map(g => g.category))]

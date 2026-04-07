@@ -1,0 +1,22 @@
+.banner { position: relative; background: linear-gradient(135deg,#1a1226,#2d1f40,#4a2a6e); padding: clamp(3.5rem,6vw,5rem) 0; overflow: hidden; }
+.blobLeft { position: absolute; top: -30%; left: -10%; width: 400px; aspect-ratio:1; background: radial-gradient(circle,var(--clr-lilac),transparent 60%); opacity: .15; filter: blur(60px); pointer-events: none; }
+.blobRight { position: absolute; bottom: -40%; right: -5%; width: 350px; aspect-ratio:1; background: radial-gradient(circle,var(--clr-lilac-light),transparent 60%); opacity: .1; filter: blur(50px); pointer-events: none; }
+.inner { display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; position: relative; z-index:1; }
+.content .text-label { display: block; margin-bottom: .75rem; }
+.title { font-family: var(--font-display); font-size: clamp(2rem,4vw,3.2rem); font-weight: 300; color: var(--clr-white); line-height: 1.15; margin-bottom: 1rem; }
+.title em { font-style: italic; color: var(--clr-lilac-light); }
+.sub { font-size: .95rem; color: rgba(255,255,255,.55); font-weight: 300; line-height: 1.7; max-width: 480px; margin-bottom: 2rem; }
+.actions { display: flex; align-items: center; gap: 1.75rem; flex-wrap: wrap; }
+.ghostLink { font-size: .875rem; font-weight: 500; color: rgba(255,255,255,.55); background: none; border: none; cursor: pointer; transition: color .2s; }
+.ghostLink:hover { color: var(--clr-lilac-light); }
+.card { flex-shrink: 0; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-xl); padding: 2rem 2.5rem; text-align: center; backdrop-filter: blur(12px); min-width: 180px; }
+.cardDiscount { display: flex; align-items: flex-start; justify-content: center; line-height: 1; margin-bottom: .35rem; }
+.discountNum { font-family: var(--font-display); font-size: 4.5rem; font-weight: 300; color: var(--clr-white); letter-spacing: -.04em; line-height: 1; }
+.discountPct { font-family: var(--font-display); font-size: 1.8rem; font-weight: 300; color: var(--clr-lilac-light); margin-top: .4rem; }
+.discountOff { font-family: var(--font-mono); font-size: .65rem; font-weight: 500; letter-spacing: .12em; color: var(--clr-lilac-muted); text-transform: uppercase; align-self: flex-end; margin-left: .25rem; margin-bottom: .75rem; }
+.cardNote { font-family: var(--font-display); font-size: 1rem; font-style: italic; font-weight: 300; color: rgba(255,255,255,.5); }
+.cardDivider { height: 1px; background: rgba(255,255,255,.1); margin: 1rem 0; }
+.cardValidity { font-size: .78rem; color: rgba(255,255,255,.45); font-family: var(--font-mono); letter-spacing: .04em; }
+.cardValidity strong { color: var(--clr-lilac-light); letter-spacing: .1em; }
+@media (max-width:768px) { .inner { grid-template-columns: 1fr; gap: 2.5rem; } }
+@media (max-width:480px) { .actions { flex-direction: column; align-items: flex-start; } }

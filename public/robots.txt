@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.chaissubeauty.co.mz/sitemap.xml
+Disallow: /assets/

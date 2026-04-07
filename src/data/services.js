@@ -1,0 +1,66 @@
+// src/data/services.js
+
+export const services = [
+  {
+    id: 1,
+    slug: 'corte-e-estilo',
+    category: 'Cabelo',
+    name: 'Corte & Estilo',
+    description: 'Cortes personalizados que realçam os seus traços únicos. Técnica, precisão e visão artística.',
+    duration: '45–60 min',
+    price: 'A partir de 1.500 MT',
+    icon: '✂',
+  },
+  {
+    id: 2,
+    slug: 'coloracao',
+    category: 'Cabelo',
+    name: 'Coloração',
+    description: 'Do balayage natural ao vivid hair — cores que expressam quem você é, com produtos premium.',
+    duration: '90–180 min',
+    price: 'A partir de 3.500 MT',
+    icon: '◑',
+  },
+  {
+    id: 3,
+    slug: 'tratamentos',
+    category: 'Tratamentos',
+    name: 'Hidratação Profunda',
+    description: 'Protocolos exclusivos de nutrição e reconstrução para cabelos com vida, brilho e leveza.',
+    duration: '60–90 min',
+    price: 'A partir de 2.000 MT',
+    icon: '◯',
+  },
+  {
+    id: 4,
+    slug: 'manicure-pedicure',
+    category: 'Unhas',
+    name: 'Manicure & Pedicure',
+    description: 'Nail art, gel, acrílico ou natural — unhas impecáveis como extensão da sua personalidade.',
+    duration: '60–90 min',
+    price: 'A partir de 800 MT',
+    icon: '◇',
+  },
+  {
+    id: 5,
+    slug: 'maquilhagem',
+    category: 'Estética',
+    name: 'Maquilhagem',
+    description: 'Para eventos, casamentos ou o dia a dia — make profissional adaptado ao seu estilo e tom.',
+    duration: '60–90 min',
+    price: 'A partir de 2.500 MT',
+    icon: '◈',
+  },
+  {
+    id: 6,
+    slug: 'massagem-facial',
+    category: 'Estética',
+    name: 'Facial & Skincare',
+    description: 'Tratamentos faciais com técnicas e produtos selecionados para nutrir, iluminar e renovar.',
+    duration: '45–60 min',
+    price: 'A partir de 1.800 MT',
+    icon: '◉',
+  },
+]
+
+export const categories = [...new Set(services.map(s => s.category))]

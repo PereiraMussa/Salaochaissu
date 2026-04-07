@@ -1,0 +1,17 @@
+.banner { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%); z-index: 900; width: min(680px,calc(100vw - 2rem)); background: var(--clr-text); border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); overflow: hidden; }
+.enter { animation: slideUp .5s var(--ease-out) both; }
+.exit  { animation: slideDown .4s var(--ease-in-out) both; }
+@keyframes slideUp   { from{opacity:0;transform:translateX(-50%) translateY(24px)} to{opacity:1;transform:translateX(-50%) translateY(0)} }
+@keyframes slideDown { from{opacity:1;transform:translateX(-50%) translateY(0)} to{opacity:0;transform:translateX(-50%) translateY(16px)} }
+.inner { display: flex; align-items: center; gap: 1.25rem; padding: 1.25rem 1.5rem; }
+.icon { font-size: 1.5rem; flex-shrink: 0; }
+.text { flex: 1; min-width: 0; }
+.title { font-size: .88rem; font-weight: 600; color: var(--clr-white); margin-bottom: .2rem; }
+.desc { font-size: .78rem; color: rgba(255,255,255,.5); line-height: 1.5; font-weight: 300; }
+.actions { display: flex; gap: .5rem; flex-shrink: 0; }
+.btnDecline,.btnAccept { padding: .55rem 1rem; border-radius: var(--radius-full); font-family: var(--font-body); font-size: .78rem; font-weight: 500; cursor: pointer; white-space: nowrap; transition: all .2s; }
+.btnDecline { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); color: rgba(255,255,255,.65); }
+.btnDecline:hover { background: rgba(255,255,255,.14); color: var(--clr-white); }
+.btnAccept { background: var(--clr-lilac); border: 1px solid var(--clr-lilac); color: var(--clr-white); }
+.btnAccept:hover { background: var(--clr-lilac-deep); }
+@media (max-width:600px) { .inner { flex-direction: column; align-items: flex-start; } .icon{display:none} .actions{width:100%} .btnDecline,.btnAccept{flex:1;text-align:center} }

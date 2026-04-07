@@ -1,0 +1,192 @@
+/* src/components/layout/Footer.module.css */
+
+.footer {
+  background: var(--clr-text);
+  color: rgba(255,255,255,0.7);
+  padding-top: clamp(3rem, 6vw, 5rem);
+}
+
+/* ─── Top ─── */
+.top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* ─── Brand ─── */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  text-decoration: none;
+}
+
+.logoMark {
+  width: 38px;
+  height: 38px;
+  background: var(--clr-lilac);
+  color: var(--clr-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.logoText {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--clr-white);
+}
+
+.logoText em {
+  font-style: italic;
+  color: var(--clr-lilac-light);
+  font-weight: 300;
+}
+
+.tagline {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 300;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Hours ─── */
+.hours {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.hourRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  gap: 1rem;
+}
+
+.hourRow span:first-child {
+  color: rgba(255,255,255,0.45);
+}
+
+.hourRow span:last-child {
+  color: rgba(255,255,255,0.7);
+  font-weight: 500;
+}
+
+.closed span:last-child {
+  color: rgba(255,255,255,0.3);
+}
+
+/* ─── Link Groups ─── */
+.linkGroup h4 {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  margin-bottom: 1.25rem;
+}
+
+.linkGroup ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.linkGroup li a,
+.linkGroup li span {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  transition: color 0.2s;
+  line-height: 1.4;
+}
+
+.linkGroup li a:hover {
+  color: var(--clr-lilac-light);
+}
+
+/* ─── Divider ─── */
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Bottom ─── */
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 2rem;
+}
+
+.bottom > p {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.35);
+}
+
+/* ─── Socials ─── */
+.socials {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.socials a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.5);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.socials a:hover {
+  border-color: var(--clr-lilac-muted);
+  background: rgba(169,135,200,0.15);
+  color: var(--clr-lilac-light);
+}
+
+/* ─── Credit ─── */
+.credit {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.25);
+}
+
+.credit span {
+  color: var(--clr-lilac-muted);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .top { grid-template-columns: 1fr 1fr; }
+  .brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 640px) {
+  .top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .brand { grid-column: 1 / -1; }
+  .bottom { justify-content: center; text-align: center; }
+}
+
+@media (max-width: 400px) {
+  .top { grid-template-columns: 1fr; }
+}

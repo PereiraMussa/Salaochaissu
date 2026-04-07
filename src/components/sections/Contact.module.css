@@ -1,0 +1,240 @@
+/* src/components/sections/Contact.module.css */
+
+.contact {
+  background: var(--clr-bg);
+}
+
+/* ─── Grid ─── */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+/* ─── Info Side ─── */
+.infoSide .text-label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.infoSide h2 {
+  margin-bottom: 1.25rem;
+}
+
+.infoSide h2 em {
+  font-style: italic;
+  color: var(--clr-lilac);
+}
+
+.sub {
+  font-size: 0.95rem;
+  color: var(--clr-text-muted);
+  font-weight: 300;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+/* ─── Info List ─── */
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.infoIcon {
+  width: 42px;
+  height: 42px;
+  background: var(--clr-lilac-pale);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-lilac-deep);
+  flex-shrink: 0;
+}
+
+.infoLabel {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-text-light);
+  margin-bottom: 0.25rem;
+}
+
+.infoValue {
+  font-size: 0.9rem;
+  color: var(--clr-text);
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a.infoValue:hover {
+  color: var(--clr-lilac);
+}
+
+/* ─── Social ─── */
+.social {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--clr-text-muted);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.socialLink:hover {
+  border-color: var(--clr-lilac-muted);
+  background: var(--clr-lilac-pale);
+  color: var(--clr-lilac-deep);
+}
+
+/* ─── Form Side ─── */
+.formSide {
+  background: var(--clr-white);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.form {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.formTitle {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--clr-text);
+  margin-bottom: 0.25rem;
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  letter-spacing: 0.02em;
+}
+
+.field input,
+.field textarea {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--clr-text);
+  background: var(--clr-bg);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  resize: none;
+  -webkit-appearance: none;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--clr-lilac);
+  box-shadow: 0 0 0 3px rgba(169,135,200,0.15);
+  background: var(--clr-white);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--clr-text-light);
+}
+
+/* ─── Form Success ─── */
+.formSuccess {
+  padding: 3rem 2.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.successIcon {
+  font-size: 2rem;
+  color: var(--clr-lilac);
+  display: block;
+}
+
+.formSuccess h3 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--clr-text);
+}
+
+.formSuccess p {
+  font-size: 0.9rem;
+  color: var(--clr-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.resetBtn {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--clr-lilac);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.resetBtn:hover {
+  color: var(--clr-lilac-deep);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .grid { gap: 3rem; }
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .fieldRow { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .form { padding: 1.5rem; }
+}

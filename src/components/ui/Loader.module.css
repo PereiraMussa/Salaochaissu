@@ -1,0 +1,17 @@
+.loader { position: fixed; inset: 0; z-index: 9999; background: var(--clr-bg); display: flex; align-items: center; justify-content: center; transition: opacity .5s var(--ease-out), transform .5s var(--ease-out); }
+.loader.exit { opacity: 0; pointer-events: none; transform: scale(1.03); }
+.inner { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.mark { width: 64px; height: 64px; background: var(--clr-lilac); border-radius: 50%; display: flex; align-items: center; justify-content: center; transform: scale(.6); opacity: 0; transition: transform .6s var(--ease-out), opacity .6s ease; }
+.mark.markVisible { transform: scale(1); opacity: 1; }
+.mark span { font-family: var(--font-display); font-size: 2rem; font-weight: 400; color: white; line-height: 1; }
+.brand { display: flex; flex-direction: column; align-items: center; animation: fadeUp .6s .3s var(--ease-out) both; }
+.brandMain { font-family: var(--font-display); font-size: 1.8rem; font-weight: 300; color: var(--clr-text); letter-spacing: .02em; line-height: 1.1; }
+.brandSub { font-family: var(--font-display); font-size: .9rem; font-style: italic; font-weight: 300; color: var(--clr-lilac); letter-spacing: .15em; text-transform: uppercase; }
+.progress { width: 120px; height: 1.5px; background: var(--clr-border); border-radius: 2px; overflow: hidden; animation: fadeUp .5s .5s var(--ease-out) both; }
+.progressBar { height: 100%; background: linear-gradient(90deg,var(--clr-lilac),var(--clr-lilac-light)); border-radius: 2px; animation: progress 1.4s .2s var(--ease-out) both; }
+@keyframes progress { from{width:0} to{width:100%} }
+.corner { position: absolute; width: 48px; height: 48px; opacity: .2; animation: fadeIn .8s .2s ease both; }
+.cornerTL { top: 2rem; left: 2rem; border-top: 1px solid var(--clr-lilac); border-left: 1px solid var(--clr-lilac); }
+.cornerBR { bottom: 2rem; right: 2rem; border-bottom: 1px solid var(--clr-lilac); border-right: 1px solid var(--clr-lilac); }
+@keyframes fadeUp { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn { from{opacity:0} to{opacity:.2} }
